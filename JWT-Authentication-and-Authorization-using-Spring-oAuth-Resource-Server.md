@@ -1,5 +1,5 @@
 
-![](https://user-images.githubusercontent.com/225936/105226334-7b91c380-5b25-11eb-8371-ecd5bfa32719.png)
+![](https://user-images.githubusercontent.com/225936/105229251-44bdac80-5b29-11eb-8b65-3621e61e737e.png)
 
 The OAuth2 Resource Server with JWT configuration adds the following components mainly:
 * **BearerTokenAuthenticationFilter** — Filter responsible for authenticating the incoming requests with JWTs in header.
